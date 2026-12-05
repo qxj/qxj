@@ -39,8 +39,8 @@
 
 #### ⭐ Recent Stars
 
-- [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (5 days ago)
-- [Minireel/HGhub](https://github.com/Minireel/HGhub) - Plug-in media player (3 weeks ago)
+- [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (6 days ago)
+- [Minireel/HGhub](https://github.com/Minireel/HGhub) - Plug-in media player (4 weeks ago)
 - [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) - Towards a More Autonomous Agent System (1 month ago)
 - [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) - ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English. (1 month ago)
 - [google-research/harness2](https://github.com/google-research/harness2) -  (1 month ago)
