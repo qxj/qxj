@@ -23,24 +23,26 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [haierkeys/fast-note-sync-service](https://github.com/haierkeys/fast-note-sync-service) ([3.6.1](https://github.com/haierkeys/fast-note-sync-service/releases/tag/3.6.1), 4 months ago) - High-performance, low-latency note synchronization, online management, and remote REST API service platform.
+- [haierkeys/fast-note-sync-service](https://github.com/haierkeys/fast-note-sync-service) ([3.6.3](https://github.com/haierkeys/fast-note-sync-service/releases/tag/3.6.3), today) - High-performance, low-latency note synchronization, online management, and remote REST API service platform.
 - [ProfFan/Snap2LaTeX](https://github.com/ProfFan/Snap2LaTeX) ([0.6.0](https://github.com/ProfFan/Snap2LaTeX/releases/tag/0.6.0), 2 years ago) - A minimalist macOS app to convert a snap of Equation to LaTeX without paying :shrug:
 
 #### 🔨 My recent Pull Requests
 
-- [技能栏知识卷轴、关闭即退出，以及控制器可脱离游戏目录运行](https://github.com/jcymeow/jcy/pull/13) on [jcymeow/jcy](https://github.com/jcymeow/jcy) (today)
+- [应用设置不再因样式动画退出](https://github.com/qxj/jcy/pull/6) on [qxj/jcy](https://github.com/qxj/jcy) (1 day ago)
+- [提示框居中，没有修改时禁用应用设置](https://github.com/qxj/jcy/pull/5) on [qxj/jcy](https://github.com/qxj/jcy) (1 day ago)
+- [应用设置的收尾改回界面线程](https://github.com/qxj/jcy/pull/4) on [qxj/jcy](https://github.com/qxj/jcy) (1 day ago)
+- [用 setWindowTitle 设置主窗口标题](https://github.com/qxj/jcy/pull/3) on [qxj/jcy](https://github.com/qxj/jcy) (1 day ago)
+- [小地图改为红叶式静态标点，悬停保留精英词缀](https://github.com/qxj/jcy/pull/2) on [qxj/jcy](https://github.com/qxj/jcy) (1 day ago)
+- [把控制器界面从 Tk 换成 PySide6](https://github.com/qxj/jcy/pull/1) on [qxj/jcy](https://github.com/qxj/jcy) (1 day ago)
+- [技能栏知识卷轴、关闭即退出，以及控制器可脱离游戏目录运行](https://github.com/jcymeow/jcy/pull/13) on [jcymeow/jcy](https://github.com/jcymeow/jcy) (1 day ago)
 - [投稿：京张先行 GREEN:LIGHT — 给AI场景开绿灯的城市通道、分级路权与可退出机制（qxj/jingzhang-green-light）](https://github.com/open-city-ai/haidian/pull/1623) on [open-city-ai/haidian](https://github.com/open-city-ai/haidian) (4 months ago)
 - [为文件和笔记仓储接口添加分页支持，并在 Git 同步服务中实现批量处理，解决大仓库容易导致OOM问题](https://github.com/haierkeys/fast-note-sync-service/pull/178) on [haierkeys/fast-note-sync-service](https://github.com/haierkeys/fast-note-sync-service) (8 months ago)
 - [UI opt, update menu bar &amp; app icon for macOS 15&#43;](https://github.com/ProfFan/Snap2LaTeX/pull/10) on [ProfFan/Snap2LaTeX](https://github.com/ProfFan/Snap2LaTeX) (1 year ago)
-- [bugfix app crash when press ESC during screencapture](https://github.com/ProfFan/Snap2LaTeX/pull/9) on [ProfFan/Snap2LaTeX](https://github.com/ProfFan/Snap2LaTeX) (2 years ago)
-- [bugfix app crash when press ESC during screencapture](https://github.com/ProfFan/Snap2LaTeX/pull/8) on [ProfFan/Snap2LaTeX](https://github.com/ProfFan/Snap2LaTeX) (2 years ago)
-- [typo fix](https://github.com/d2l-ai/d2l-zh/pull/999) on [d2l-ai/d2l-zh](https://github.com/d2l-ai/d2l-zh) (5 years ago)
-- [fix avahi compile error](https://github.com/coolsnowwolf/packages/pull/39) on [coolsnowwolf/packages](https://github.com/coolsnowwolf/packages) (6 years ago)
-- [locate package configuration by name](https://github.com/jwiegley/use-package/pull/191) on [jwiegley/use-package](https://github.com/jwiegley/use-package) (11 years ago)
 
 #### ⭐ Recent Stars
 
-- [datawhalechina/every-embodied](https://github.com/datawhalechina/every-embodied) - 仅需Python基础，从0构建自己的具身智能机器人；从0逐步构建VLA/OpenVLA/SmolVLA/Pi0， 深入理解具身智能 (4 days ago)
+- [D2R-Reimagined/d2r-reimagined-mod](https://github.com/D2R-Reimagined/d2r-reimagined-mod) - The source code for the Diablo II Mod Reimagined. Found on nexus mods here:  https://www.nexusmods.com/diablo2resurrected/mods/503 (today)
+- [datawhalechina/every-embodied](https://github.com/datawhalechina/every-embodied) - 仅需Python基础，从0构建自己的具身智能机器人；从0逐步构建VLA/OpenVLA/SmolVLA/Pi0， 深入理解具身智能 (5 days ago)
 - [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (2 weeks ago)
 - [Minireel/HGhub](https://github.com/Minireel/HGhub) - Plug-in media player (1 month ago)
 - [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) - Towards a More Autonomous Agent System (1 month ago)
@@ -49,7 +51,6 @@
 - [Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness) - 🐧 Self-Evolving Harness OS for RSI (1 month ago)
 - [TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simulation](https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simulation) -  (2 months ago)
 - [getzep/graphiti](https://github.com/getzep/graphiti) - Build Real-Time Knowledge Graphs for AI Agents (2 months ago)
-- [build123d/build123d](https://github.com/build123d/build123d) - A python CAD programming library (2 months ago)
 
 #### 📫 How to reach me
 
