@@ -28,13 +28,13 @@
 
 #### 🔨 My recent Pull Requests
 
-- [应用设置不再因样式动画退出](https://github.com/qxj/jcy/pull/6) on [qxj/jcy](https://github.com/qxj/jcy) (1 week ago)
-- [提示框居中，没有修改时禁用应用设置](https://github.com/qxj/jcy/pull/5) on [qxj/jcy](https://github.com/qxj/jcy) (1 week ago)
-- [应用设置的收尾改回界面线程](https://github.com/qxj/jcy/pull/4) on [qxj/jcy](https://github.com/qxj/jcy) (1 week ago)
-- [用 setWindowTitle 设置主窗口标题](https://github.com/qxj/jcy/pull/3) on [qxj/jcy](https://github.com/qxj/jcy) (1 week ago)
-- [小地图改为红叶式静态标点，悬停保留精英词缀](https://github.com/qxj/jcy/pull/2) on [qxj/jcy](https://github.com/qxj/jcy) (1 week ago)
-- [把控制器界面从 Tk 换成 PySide6](https://github.com/qxj/jcy/pull/1) on [qxj/jcy](https://github.com/qxj/jcy) (1 week ago)
-- [技能栏知识卷轴、关闭即退出，以及控制器可脱离游戏目录运行](https://github.com/jcymeow/jcy/pull/13) on [jcymeow/jcy](https://github.com/jcymeow/jcy) (1 week ago)
+- [应用设置不再因样式动画退出](https://github.com/qxj/jcy/pull/6) on [qxj/jcy](https://github.com/qxj/jcy) (2 weeks ago)
+- [提示框居中，没有修改时禁用应用设置](https://github.com/qxj/jcy/pull/5) on [qxj/jcy](https://github.com/qxj/jcy) (2 weeks ago)
+- [应用设置的收尾改回界面线程](https://github.com/qxj/jcy/pull/4) on [qxj/jcy](https://github.com/qxj/jcy) (2 weeks ago)
+- [用 setWindowTitle 设置主窗口标题](https://github.com/qxj/jcy/pull/3) on [qxj/jcy](https://github.com/qxj/jcy) (2 weeks ago)
+- [小地图改为红叶式静态标点，悬停保留精英词缀](https://github.com/qxj/jcy/pull/2) on [qxj/jcy](https://github.com/qxj/jcy) (2 weeks ago)
+- [把控制器界面从 Tk 换成 PySide6](https://github.com/qxj/jcy/pull/1) on [qxj/jcy](https://github.com/qxj/jcy) (2 weeks ago)
+- [技能栏知识卷轴、关闭即退出，以及控制器可脱离游戏目录运行](https://github.com/jcymeow/jcy/pull/13) on [jcymeow/jcy](https://github.com/jcymeow/jcy) (2 weeks ago)
 - [投稿：京张先行 GREEN:LIGHT — 给AI场景开绿灯的城市通道、分级路权与可退出机制（qxj/jingzhang-green-light）](https://github.com/open-city-ai/haidian/pull/1623) on [open-city-ai/haidian](https://github.com/open-city-ai/haidian) (4 months ago)
 - [为文件和笔记仓储接口添加分页支持，并在 Git 同步服务中实现批量处理，解决大仓库容易导致OOM问题](https://github.com/haierkeys/fast-note-sync-service/pull/178) on [haierkeys/fast-note-sync-service](https://github.com/haierkeys/fast-note-sync-service) (9 months ago)
 - [UI opt, update menu bar &amp; app icon for macOS 15&#43;](https://github.com/ProfFan/Snap2LaTeX/pull/10) on [ProfFan/Snap2LaTeX](https://github.com/ProfFan/Snap2LaTeX) (1 year ago)
@@ -43,7 +43,7 @@
 
 - [D2R-Reimagined/d2r-reimagined-mod](https://github.com/D2R-Reimagined/d2r-reimagined-mod) - The source code for the Diablo II Mod Reimagined. Found on nexus mods here:  https://www.nexusmods.com/diablo2resurrected/mods/503 (1 week ago)
 - [datawhalechina/every-embodied](https://github.com/datawhalechina/every-embodied) - 仅需Python基础，从0构建自己的具身智能机器人；从0逐步构建VLA/OpenVLA/SmolVLA/Pi0， 深入理解具身智能 (2 weeks ago)
-- [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (3 weeks ago)
+- [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (4 weeks ago)
 - [Minireel/HGhub](https://github.com/Minireel/HGhub) - Plug-in media player (1 month ago)
 - [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) - Towards a More Autonomous Agent System (1 month ago)
 - [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) - ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English. (1 month ago)
